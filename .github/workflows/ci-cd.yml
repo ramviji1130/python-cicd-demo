@@ -28,8 +28,8 @@ jobs:
       - name: Lint
         run: ruff check .
 
-      - name: Test
-        run: pytest -v
+      - name: Run tests
+        run: python -m pytest
 
   # 2) Build the Docker image and push it to GitHub Container Registry
   build-and-push:
